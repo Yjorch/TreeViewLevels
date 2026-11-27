@@ -1,3 +1,4 @@
+import FreeCAD as App
 import FreeCADGui as Gui
 from PySide6 import QtWidgets
 import os
@@ -27,6 +28,9 @@ def expand_to_depth(tree, item, current_depth, max_depth):
 
 
 def show_level(level):
+    doc = App.activeDocument()
+    if not doc:
+        return
 
     mw = Gui.getMainWindow()
 
@@ -40,20 +44,38 @@ def show_level(level):
         root = tree.invisibleRootItem()
 
         for i in range(root.childCount()):
-            expand_to_depth(
-                tree,
-                root.child(i),
-                1,
-                level - 1
-            )
+            item = root.child(i)
+            # Aplica la expansión únicamente si el elemento del árbol corresponde al documento activo
+            if item.text(0) == doc.Name or item.text(0) == doc.Label:
+                expand_to_depth(
+                    tree,
+                    item,
+                    1,
+                    level - 1
+                )
 
 
 def expand_all():
+    doc = App.activeDocument()
+    if not doc:
+        return
 
     mw = Gui.getMainWindow()
 
     for tree in mw.findChildren(QtWidgets.QTreeWidget):
-        tree.expandAll()
+        tree.collapseAll()
+        root = tree.invisibleRootItem()
+
+        for i in range(root.childCount()):
+            item = root.child(i)
+            # Expande por completo únicamente el documento activo
+            if item.text(0) == doc.Name or item.text(0) == doc.Label:
+                expand_to_depth(
+                    tree,
+                    item,
+                    1,
+                    9999
+                )
 
 
 class Level1_Command:
@@ -65,7 +87,7 @@ class Level1_Command:
                 "TreeView_Collapse_Level1.svg"
             ),
             "MenuText": "TreeView Level 1",
-            "ToolTip": "Show document only"
+            "ToolTip": "Show active document only"
         }
 
     def Activated(self):
@@ -84,7 +106,7 @@ class Level2_Command:
                 "TreeView_Collapse_Level2.svg"
             ),
             "MenuText": "TreeView Level 2",
-            "ToolTip": "Show first level"
+            "ToolTip": "Show first level of active document"
         }
 
     def Activated(self):
@@ -103,7 +125,7 @@ class Level3_Command:
                 "TreeView_Collapse_Level3.svg"
             ),
             "MenuText": "TreeView Level 3",
-            "ToolTip": "Show second level"
+            "ToolTip": "Show second level of active document"
         }
 
     def Activated(self):
@@ -122,7 +144,7 @@ class Level4_Command:
                 "TreeView_Collapse_Level4.svg"
             ),
             "MenuText": "TreeView Level 4",
-            "ToolTip": "Show third level"
+            "ToolTip": "Show third level of active document"
         }
 
     def Activated(self):
@@ -141,7 +163,7 @@ class ExpandAll_Command:
                 "TreeView_Expand_ALL.svg"
             ),
             "MenuText": "TreeView Level ALL",
-            "ToolTip": "Expand complete tree"
+            "ToolTip": "Expand complete active document tree"
         }
 
     def Activated(self):
