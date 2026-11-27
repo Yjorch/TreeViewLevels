@@ -21,6 +21,4 @@ Then use:
 
 Tools → Customize → Toolbars
 
-to add the commands to your preferred toolbar.License
-
-LGPL-2.1-or-later
+to add the commands to your preferred toolbar.
