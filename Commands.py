@@ -140,7 +140,7 @@ class ExpandAll_Command:
                 ICON_DIR,
                 "TreeView_Expand_ALL.svg"
             ),
-            "MenuText": "Expand All Levels",
+            "MenuText": "TreeView Level ALL",
             "ToolTip": "Expand complete tree"
         }
 
