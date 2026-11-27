@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="7.4634824mm"
+   height="7.7913685mm"
+   viewBox="0 0 7.4634824 7.7913685"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-7.7381185,-37.293433)">
+    <g
+       id="g7"
+       transform="translate(-16.074381,-25.677401)">
+      <g
+         id="layer1-1"
+         transform="translate(0.401768,29.64653)">
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.25"
+           x="25.088221"
+           y="39.693192"
+           id="text4-4"><tspan
+             id="tspan4-23"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:0.25"
+             x="25.088221"
+             y="39.693192">4</tspan></text>
+        <ellipse
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.25"
+           id="path4-2"
+           cx="27.142473"
+           cy="37.219986"
+           rx="3.6067417"
+           ry="3.7706845" />
+      </g>
+    </g>
+  </g>
+</svg>

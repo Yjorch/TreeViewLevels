@@ -1,0 +1,177 @@
+import FreeCADGui as Gui
+from PySide6 import QtWidgets
+import os
+
+
+ICON_DIR = os.path.join(
+    os.path.dirname(__file__),
+    "Resources",
+    "Icons"
+)
+
+
+def expand_to_depth(tree, item, current_depth, max_depth):
+
+    if current_depth > max_depth:
+        return
+
+    tree.expandItem(item)
+
+    for i in range(item.childCount()):
+        expand_to_depth(
+            tree,
+            item.child(i),
+            current_depth + 1,
+            max_depth
+        )
+
+
+def show_level(level):
+
+    mw = Gui.getMainWindow()
+
+    for tree in mw.findChildren(QtWidgets.QTreeWidget):
+
+        tree.collapseAll()
+
+        if level == 1:
+            continue
+
+        root = tree.invisibleRootItem()
+
+        for i in range(root.childCount()):
+            expand_to_depth(
+                tree,
+                root.child(i),
+                1,
+                level - 1
+            )
+
+
+def expand_all():
+
+    mw = Gui.getMainWindow()
+
+    for tree in mw.findChildren(QtWidgets.QTreeWidget):
+        tree.expandAll()
+
+
+class Level1_Command:
+
+    def GetResources(self):
+        return {
+            "Pixmap": os.path.join(
+                ICON_DIR,
+                "TreeView_Collapse_Level1.svg"
+            ),
+            "MenuText": "TreeView Level 1",
+            "ToolTip": "Show document only"
+        }
+
+    def Activated(self):
+        show_level(1)
+
+    def IsActive(self):
+        return True
+
+
+class Level2_Command:
+
+    def GetResources(self):
+        return {
+            "Pixmap": os.path.join(
+                ICON_DIR,
+                "TreeView_Collapse_Level2.svg"
+            ),
+            "MenuText": "TreeView Level 2",
+            "ToolTip": "Show first level"
+        }
+
+    def Activated(self):
+        show_level(2)
+
+    def IsActive(self):
+        return True
+
+
+class Level3_Command:
+
+    def GetResources(self):
+        return {
+            "Pixmap": os.path.join(
+                ICON_DIR,
+                "TreeView_Collapse_Level3.svg"
+            ),
+            "MenuText": "TreeView Level 3",
+            "ToolTip": "Show second level"
+        }
+
+    def Activated(self):
+        show_level(3)
+
+    def IsActive(self):
+        return True
+
+
+class Level4_Command:
+
+    def GetResources(self):
+        return {
+            "Pixmap": os.path.join(
+                ICON_DIR,
+                "TreeView_Collapse_Level4.svg"
+            ),
+            "MenuText": "TreeView Level 4",
+            "ToolTip": "Show third level"
+        }
+
+    def Activated(self):
+        show_level(4)
+
+    def IsActive(self):
+        return True
+
+
+class ExpandAll_Command:
+
+    def GetResources(self):
+        return {
+            "Pixmap": os.path.join(
+                ICON_DIR,
+                "TreeView_Expand_ALL.svg"
+            ),
+            "MenuText": "Expand All",
+            "ToolTip": "Expand complete tree"
+        }
+
+    def Activated(self):
+        expand_all()
+
+    def IsActive(self):
+        return True
+
+
+Gui.addCommand(
+    "TreeViewLevel1",
+    Level1_Command()
+)
+
+Gui.addCommand(
+    "TreeViewLevel2",
+    Level2_Command()
+)
+
+Gui.addCommand(
+    "TreeViewLevel3",
+    Level3_Command()
+)
+
+Gui.addCommand(
+    "TreeViewLevel4",
+    Level4_Command()
+)
+
+Gui.addCommand(
+    "TreeViewExpandAll",
+    ExpandAll_Command()
+)
