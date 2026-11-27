@@ -14,10 +14,16 @@ Utility for FreeCAD that adds commands to collapse or expand the Tree View to pr
 
 1. Download the repository as a ZIP file: (Code → Download ZIP)
 2. Extract the ZIP file.
-3. Copy the folder:
-   "TreeViewLevels"
-   to your **Freecad/Mod** directory.
-   (Example Windows: "C:\Users\<username>\AppData\Roaming\FreeCAD\v1-1\Mod")
+3. Open the extracted folder "TreeViewLevels-main"
+4. Inside, there is another folder with the same name called "TreeViewLevels-main" Copy this folder
+   to your **Freecad/Mod** directory:
+
+#### Windows
+%APPDATA%\FreeCAD\<version>\Mod\
+Example:
+C:\Users\<username>\AppData\Roaming\FreeCAD\v26-3\Mod\
+#### Linux
+~/.local/share/FreeCAD/Mod/
 
 4. Restart FreeCAD.
 5. In FreeCad, Open:Tools → Customize
