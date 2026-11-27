@@ -10,18 +10,20 @@ Utility for FreeCAD that adds commands to collapse or expand the Tree View to pr
 * TreeView Level 4 → Show third level
 * TreeView Expand All → Expand complete tree
 
-Installation
+## Installation
 
-Copy the folder "TreeViewLevels"
+1. Download the repository as a ZIP file: (Code → Download ZIP)
+2. Extract the ZIP file.
+3. Copy the folder:
+   "TreeViewLevels"
+   to your **Freecad/Mod** directory.
+   (Example Windows: "C:\Users\<username>\AppData\Roaming\FreeCAD\v1-1\Mod")
 
-to:
+4. Restart FreeCAD.
+5. In FreeCad, Open:Tools → Customize
+6. Create a new toolbar, preferably under "Global" and assign it a name (e.g., TreeView Levels). 
+7. Look for the commands "Level" and "All" as shown in the image
+<img width="646" height="653" alt="image" src="https://github.com/user-attachments/assets/e627ef74-cfb8-4271-9424-c68bad34547e" />
 
-FreeCAD/Mod/
+8. Add those commands to your new created toolbar.
 
-Restart FreeCAD.
-
-Then use:
-
-Tools → Customize → Toolbars
-
-to add the commands to your preferred toolbar.
