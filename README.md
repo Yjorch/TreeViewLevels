@@ -31,5 +31,5 @@ C:\Users\<username>\AppData\Roaming\FreeCAD\v26-3\Mod\
 7. Look for the commands "Level" and "All" as shown in the image
 <img width="646" height="653" alt="image" src="https://github.com/user-attachments/assets/e627ef74-cfb8-4271-9424-c68bad34547e" />
 
-8. Add those commands to your new created toolbar.
+8. Select the created toolbar and add those commands to it.
 
