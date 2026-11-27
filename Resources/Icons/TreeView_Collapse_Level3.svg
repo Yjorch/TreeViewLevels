@@ -13,25 +13,27 @@
      id="defs1" />
   <g
      id="layer1"
-     transform="translate(-7.7381185,-27.411256)">
+     transform="translate(-7.7381185,-27.434755)">
     <g
        id="g6"
-       transform="translate(-15.070258,-23.877674)">
+       transform="translate(-15.070258,-23.854173)"
+       style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-opacity:1">
       <g
          id="layer1-7"
-         transform="translate(-0.6023548,17.964627)">
+         transform="translate(-0.6023548,17.964627)"
+         style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-opacity:1">
         <text
            xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.25"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#4d4d4d;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.25;stroke-opacity:1"
            x="25.233126"
            y="39.838097"
            id="text4-1"><tspan
              id="tspan4-1"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:0.25"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#4d4d4d;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.25;stroke-opacity:1"
              x="25.233126"
              y="39.838097">3</tspan></text>
         <ellipse
-           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.25"
+           style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.25;stroke-opacity:1"
            id="path4-5"
            cx="27.142473"
            cy="37.219986"
