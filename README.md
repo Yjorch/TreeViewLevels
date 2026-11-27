@@ -26,7 +26,7 @@ C:\Users\<username>\AppData\Roaming\FreeCAD\v26-3\Mod\
 ~/.local/share/FreeCAD/Mod/
 
 4. Restart FreeCAD.
-5. In FreeCad, Open:Tools → Customize
+5. In FreeCad, Open:Tools → Customize → Toolbars
 6. Create a new toolbar, preferably under "Global" and assign it a name (e.g., TreeView Levels). 
 7. Look for the commands "Level" and "All" as shown in the image
 <img width="646" height="653" alt="image" src="https://github.com/user-attachments/assets/e627ef74-cfb8-4271-9424-c68bad34547e" />
