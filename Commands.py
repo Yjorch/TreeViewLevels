@@ -10,6 +10,12 @@ ICON_DIR = os.path.join(
     "Icons"
 )
 
+def collapse_branch(tree, item):
+
+    tree.collapseItem(item)
+
+    for i in range(item.childCount()):
+        collapse_branch(tree, item.child(i))
 
 def expand_to_depth(tree, item, current_depth, max_depth):
 
@@ -28,7 +34,9 @@ def expand_to_depth(tree, item, current_depth, max_depth):
 
 
 def show_level(level):
+
     doc = App.activeDocument()
+
     if not doc:
         return
 
@@ -36,46 +44,58 @@ def show_level(level):
 
     for tree in mw.findChildren(QtWidgets.QTreeWidget):
 
-        tree.collapseAll()
-
-        if level == 1:
-            continue
-
         root = tree.invisibleRootItem()
 
         for i in range(root.childCount()):
-            item = root.child(i)
-            # Aplica la expansión únicamente si el elemento del árbol corresponde al documento activo
-            if item.text(0) == doc.Name or item.text(0) == doc.Label:
-                expand_to_depth(
-                    tree,
-                    item,
-                    1,
-                    level - 1
-                )
 
+            item = root.child(i)
+
+            if item.text(0) == doc.Name or item.text(0) == doc.Label:
+
+                collapse_branch(tree, item)
+
+                tree.expandItem(item)
+
+                if level == 1:
+                    return
+
+                for j in range(item.childCount()):
+                    expand_to_depth(
+                        tree,
+                        item.child(j),
+                        1,
+                        level - 1
+                    )
+
+                return
 
 def expand_all():
+
     doc = App.activeDocument()
+
     if not doc:
         return
 
     mw = Gui.getMainWindow()
 
     for tree in mw.findChildren(QtWidgets.QTreeWidget):
-        tree.collapseAll()
+
         root = tree.invisibleRootItem()
 
         for i in range(root.childCount()):
+
             item = root.child(i)
-            # Expande por completo únicamente el documento activo
+
             if item.text(0) == doc.Name or item.text(0) == doc.Label:
+
                 expand_to_depth(
                     tree,
                     item,
                     1,
                     9999
                 )
+
+                return
 
 
 class Level1_Command:
