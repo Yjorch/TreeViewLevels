@@ -32,4 +32,5 @@ C:\Users\<username>\AppData\Roaming\FreeCAD\v26-3\Mod\
 <img width="646" height="653" alt="image" src="https://github.com/user-attachments/assets/e627ef74-cfb8-4271-9424-c68bad34547e" />
 
 8. Select the created toolbar and add those commands to it.
-
+9. (Change the workbench to force Freecad to update)
+10. Select your new toolbar under the View tab in the upper menu → Toolbars
