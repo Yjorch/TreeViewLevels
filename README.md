@@ -1,6 +1,9 @@
 # TreeViewLevels
 Utility for FreeCAD that adds commands to collapse or expand the Tree View to predefined levels.
 
+<img width="317" height="65" alt="image" src="https://github.com/user-attachments/assets/0cef4468-215c-4e30-aaf8-68528f8648e6" />
+
+
 * TreeView Level 1 → Show document only
 * TreeView Level 2 → Show first level
 * TreeView Level 3 → Show second level
